@@ -29,7 +29,7 @@
   }
   .wrap{max-width:1100px; margin:0 auto; position:relative}
 
-  /* floating sky bits */
+                         
   .sky{position:fixed; inset:0; pointer-events:none; z-index:0; overflow:hidden}
   .sky span{position:absolute; font-size:clamp(28px,5vw,48px); opacity:.85; animation:float 9s ease-in-out infinite}
   .sky span:nth-child(1){left:4%; top:70%; animation-delay:-2s}
@@ -60,7 +60,8 @@
     display:grid; grid-template-columns:repeat(2,1fr);
     gap:clamp(18px,3vw,30px); max-width:900px; margin:0 auto;
   }
-  @media (max-width:600px){ .grid{grid-template-columns:1fr} }
+  .grid > .tile:last-child:nth-child(odd){grid-column:1/-1; justify-self:center; width:calc(50% - clamp(9px,1.5vw,15px))}
+  @media (max-width:600px){ .grid{grid-template-columns:1fr} .grid > .tile:last-child:nth-child(odd){width:100%} }
 
   .tile{position:relative}
   .card{
@@ -105,6 +106,7 @@
   .t-klipp   .card{--bg:#ffe066; --bg2:#ffb02e}
   .t-jord    .card{--bg:#9ff0a8; --bg2:#4fd18b}
   .t-goblin  .card{--bg:#c9a8ff; --bg2:#8f6bff}
+  .t-monster .card{--bg:#ffb38a; --bg2:#ff7a59}
 
   footer{position:relative; z-index:1; text-align:center; margin-top:40px}
   footer a{
@@ -128,24 +130,24 @@
 
   <div class="grid">
 
-    <!-- LADYBUG GARDEN -->
+    
     <div class="tile t-ladybug">
       <button class="say" type="button" data-say="Ladybug Garden. Fly a ladybug to the flowers!" aria-label="Say it out loud">🔊</button>
       <a class="card" href="https://technicallytechnicaldesign.github.io/LADYBUG_GARDEN/">
         <div class="art">
           <svg viewBox="0 0 200 200" aria-hidden="true">
             <g stroke="#2a1840" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-              <!-- flower -->
+              
               <path d="M150 196 V150" fill="none" stroke="#2f9e57"/>
               <g fill="#fff">
                 <circle cx="150" cy="122" r="15"/><circle cx="172" cy="138" r="15"/><circle cx="128" cy="138" r="15"/>
                 <circle cx="162" cy="160" r="15"/><circle cx="138" cy="160" r="15"/>
               </g>
               <circle cx="150" cy="144" r="12" fill="#ffd84a"/>
-              <!-- antennae -->
+              
               <path d="M70 52 Q58 22 40 22 M96 50 Q102 20 120 16" fill="none"/>
               <circle cx="40" cy="22" r="6" fill="#2a1840"/><circle cx="120" cy="16" r="6" fill="#2a1840"/>
-              <!-- body -->
+              
               <circle cx="84" cy="66" r="24" fill="#2a1840"/>
               <ellipse cx="84" cy="118" rx="62" ry="56" fill="#ff3b4f"/>
               <path d="M84 64 V172" fill="none"/>
@@ -153,7 +155,7 @@
               <circle cx="50" cy="138" r="9"  fill="#2a1840"/><circle cx="118" cy="138" r="9"  fill="#2a1840"/>
               <circle cx="84" cy="150" r="8" fill="#2a1840"/>
             </g>
-            <!-- face -->
+            
             <circle cx="76" cy="62" r="5" fill="#fff"/><circle cx="94" cy="62" r="5" fill="#fff"/>
             <path d="M76 74 Q85 82 94 74" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
           </svg>
@@ -163,24 +165,24 @@
       </a>
     </div>
 
-    <!-- KLIPP -->
+    
     <div class="tile t-klipp">
       <button class="say" type="button" data-say="Klipp. Make your own cartoon movie!" aria-label="Say it out loud">🔊</button>
       <a class="card" href="https://technicallytechnicaldesign.github.io/KLIPP/">
         <div class="art">
           <svg viewBox="0 0 200 200" aria-hidden="true">
             <g stroke="#2a1840" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
-              <!-- reels -->
+              
               <circle cx="62" cy="48" r="30" fill="#fff"/><circle cx="122" cy="44" r="34" fill="#fff"/>
               <circle cx="62" cy="48" r="7" fill="#2a1840"/><circle cx="122" cy="44" r="8" fill="#2a1840"/>
-              <!-- body -->
+              
               <rect x="26" y="80" width="120" height="84" rx="16" fill="#4f7dff"/>
               <path d="M146 104 L184 84 V160 L146 140 Z" fill="#2a1840"/>
               <circle cx="72" cy="122" r="22" fill="#fff"/>
               <circle cx="72" cy="122" r="10" fill="#2a1840"/>
               <circle cx="122" cy="98" r="7" fill="#ff3b4f"/>
             </g>
-            <!-- sparkles -->
+            
             <g fill="#fff" stroke="#2a1840" stroke-width="4" stroke-linejoin="round">
               <path d="M170 20 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6z"/>
               <path d="M20 176 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4z"/>
@@ -193,29 +195,29 @@
       </a>
     </div>
 
-    <!-- LITTLE JORD -->
+    
     <div class="tile t-jord">
       <button class="say" type="button" data-say="Little Jord. Say hello to your garden friend!" aria-label="Say it out loud">🔊</button>
       <a class="card" href="https://technicallytechnicaldesign.github.io/JORD/">
         <div class="art">
           <svg viewBox="0 0 200 200" aria-hidden="true">
             <g stroke="#2a1840" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
-              <!-- sprout -->
+              
               <path d="M100 54 V30" fill="none" stroke="#2a1840"/>
               <path d="M100 34 Q74 10 58 30 Q80 46 100 34 Z" fill="#7be07f"/>
               <path d="M100 30 Q124 4 144 22 Q122 42 100 30 Z" fill="#7be07f"/>
-              <!-- blob body -->
+              
               <path d="M40 150 Q30 64 100 56 Q170 64 160 150 Q160 180 100 180 Q40 180 40 150 Z" fill="#a8744a"/>
-              <!-- arms -->
+              
               <path d="M44 128 Q22 118 20 98" fill="none"/>
               <path d="M156 128 Q178 118 182 98" fill="none"/>
             </g>
-            <!-- face -->
+            
             <circle cx="78" cy="112" r="9" fill="#2a1840"/><circle cx="122" cy="112" r="9" fill="#2a1840"/>
             <circle cx="81" cy="109" r="3" fill="#fff"/><circle cx="125" cy="109" r="3" fill="#fff"/>
             <ellipse cx="64" cy="134" rx="10" ry="6" fill="#ff8fb3"/><ellipse cx="136" cy="134" rx="10" ry="6" fill="#ff8fb3"/>
             <path d="M86 136 Q100 150 114 136" fill="none" stroke="#2a1840" stroke-width="6" stroke-linecap="round"/>
-            <!-- little heart -->
+            
             <path d="M172 60 c-6 -10 -20 -4 -14 6 l14 14 14 -14 c6 -10 -8 -16 -14 -6z" fill="#ff4f6d" stroke="#2a1840" stroke-width="4" stroke-linejoin="round"/>
           </svg>
         </div>
@@ -224,29 +226,29 @@
       </a>
     </div>
 
-    <!-- GOBLIN ORCHESTRA -->
+    
     <div class="tile t-goblin">
       <button class="say" type="button" data-say="Goblin Orchestra. Sing with the tiny goblins!" aria-label="Say it out loud">🔊</button>
       <a class="card" href="https://technicallytechnicaldesign.github.io/vaguely-finished-miniprojects/sound-play/stardust-goblin-orchestra.html">
         <div class="art">
           <svg viewBox="0 0 200 200" aria-hidden="true">
             <g stroke="#2a1840" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
-              <!-- ears -->
+              
               <path d="M52 92 L8 66 L50 116 Z" fill="#8be36b"/>
               <path d="M148 92 L192 66 L150 116 Z" fill="#8be36b"/>
-              <!-- head -->
+              
               <ellipse cx="100" cy="112" rx="58" ry="54" fill="#8be36b"/>
-              <!-- party hat -->
+              
               <path d="M74 64 L100 10 L126 64 Z" fill="#ffd84a"/>
               <circle cx="100" cy="10" r="8" fill="#ff4f6d"/>
             </g>
             <circle cx="80" cy="104" r="11" fill="#fff" stroke="#2a1840" stroke-width="5"/>
             <circle cx="120" cy="104" r="11" fill="#fff" stroke="#2a1840" stroke-width="5"/>
             <circle cx="82" cy="106" r="5" fill="#2a1840"/><circle cx="118" cy="106" r="5" fill="#2a1840"/>
-            <!-- singing mouth -->
+            
             <ellipse cx="100" cy="140" rx="14" ry="16" fill="#2a1840"/>
             <ellipse cx="100" cy="148" rx="8" ry="5" fill="#ff8fb3"/>
-            <!-- notes -->
+            
             <g fill="#2a1840" stroke="#2a1840" stroke-width="5" stroke-linecap="round">
               <path d="M168 120 V86 L188 80 V112" fill="none"/>
               <ellipse cx="162" cy="122" rx="8" ry="6"/><ellipse cx="182" cy="114" rx="8" ry="6"/>
@@ -263,13 +265,52 @@
       </a>
     </div>
 
+    
+    <div class="tile t-monster">
+      <button class="say" type="button" data-say="Monster Band. Put the monsters on the stage and make music!" aria-label="Say it out loud">🔊</button>
+      <a class="card" href="https://technicallytechnicaldesign.github.io/monster-band/">
+        <div class="art">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <g stroke="#2a1840" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+              
+              <path d="M8 178 H192" fill="none"/>
+              
+              <path d="M58 52 V68" fill="none"/>
+              <circle cx="58" cy="46" r="8" fill="#ff4f6d"/>
+              <rect x="22" y="68" width="72" height="76" rx="14" fill="#8ecae6"/>
+              <rect x="34" y="84" width="48" height="26" rx="8" fill="#2a1840"/>
+              <path d="M44 162 V178 M72 162 V178" fill="none"/>
+              <path d="M38 126 Q58 138 78 126" fill="none"/>
+              
+              <path d="M146 60 C126 92 108 112 108 136 a38 30 0 0 0 76 0 c0-24-18-44-38-76z" fill="#ff5d8f"/>
+            </g>
+            <rect x="42" y="90" width="10" height="13" rx="2" fill="#8cff98"/><rect x="64" y="90" width="10" height="13" rx="2" fill="#8cff98"/>
+            <circle cx="134" cy="128" r="9" fill="#fff" stroke="#2a1840" stroke-width="4"/><circle cx="158" cy="128" r="9" fill="#fff" stroke="#2a1840" stroke-width="4"/>
+            <circle cx="135" cy="130" r="4" fill="#2a1840"/><circle cx="159" cy="130" r="4" fill="#2a1840"/>
+            <ellipse cx="146" cy="152" rx="9" ry="10" fill="#2a1840"/>
+            <ellipse cx="128" cy="96" rx="5" ry="10" fill="#fff8" transform="rotate(25 128 96)"/>
+            
+            <g fill="#2a1840" stroke="#2a1840" stroke-width="5" stroke-linecap="round">
+              <path d="M108 40 V14 L126 9 V34" fill="none"/>
+              <ellipse cx="102" cy="42" rx="7" ry="5"/><ellipse cx="120" cy="36" rx="7" ry="5"/>
+            </g>
+            <g fill="#fff" stroke="#2a1840" stroke-width="4" stroke-linejoin="round">
+              <path d="M176 20 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5z"/>
+            </g>
+          </svg>
+        </div>
+        <div class="name"><span class="emo">🥁</span>Monster Band</div>
+        <div class="what">Make music with monsters!</div>
+      </a>
+    </div>
+
   </div>
 
   <footer><a href="../">← grown-up stuff</a></footer>
 </main>
 
 <script>
-  // 🔊 buttons read the card out loud, for kiddos who are not reading yet.
+                                                                           
   const voice = window.speechSynthesis;
   document.querySelectorAll(".say").forEach(btn => {
     if (!voice) { btn.hidden = true; return; }
