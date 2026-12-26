@@ -102,7 +102,7 @@
   .say.talking{animation:pulse .5s ease-in-out infinite alternate}
   @keyframes pulse{to{transform:scale(1.12)}}
 
-  .t-ladybug .card{--bg:#ff8a8a; --bg2:#ff4f6d}
+  .t-animals .card{--bg:#8fdcff; --bg2:#6a63d8}
   .t-klipp   .card{--bg:#ffe066; --bg2:#ffb02e}
   .t-jord    .card{--bg:#9ff0a8; --bg2:#4fd18b}
   .t-goblin  .card{--bg:#c9a8ff; --bg2:#8f6bff}
@@ -133,37 +133,44 @@
   <div class="grid">
 
     
-    <div class="tile t-ladybug">
-      <button class="say" type="button" data-say="Ladybug Garden. Fly a ladybug to the flowers!" aria-label="Say it out loud">🔊</button>
-      <a class="card" href="https://technicallytechnicaldesign.github.io/LADYBUG_GARDEN/">
+    <div class="tile t-animals">
+      <button class="say" type="button" data-say="Animal Games. Be a ladybug, or a bat!" aria-label="Say it out loud">🔊</button>
+      <a class="card" href="https://technicallytechnicaldesign.github.io/animal-games/">
         <div class="art">
           <svg viewBox="0 0 200 200" aria-hidden="true">
-            <g stroke="#2a1840" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-              
-              <path d="M150 196 V150" fill="none" stroke="#2f9e57"/>
-              <g fill="#fff">
-                <circle cx="150" cy="122" r="15"/><circle cx="172" cy="138" r="15"/><circle cx="128" cy="138" r="15"/>
-                <circle cx="162" cy="160" r="15"/><circle cx="138" cy="160" r="15"/>
+            <g stroke="#2a1840" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M96 10Q150 0 214 8" fill="none" stroke-width="15"/><path d="M96 10Q150 0 214 8" fill="none" stroke="#8a5a3c" stroke-width="7"/>
+              <g transform="translate(150 78) rotate(180) scale(.6) translate(-150 -118)">
+              <path d="M132 210V236M168 210V236" fill="none" stroke-width="12"/><path d="M132 234H120M168 234H180" fill="none" stroke-width="8"/>
+              <g transform="translate(122 0) scale(.34 1) translate(-122 0)"><path d="M122 142C90 96 40 78-22 92C-8 116-8 140-14 166C10 150 30 158 40 182C60 164 82 172 92 200Q112 204 124 200Z" fill="#ff8ac4"/><path d="M118 146Q60 118 -18 96M116 150Q70 150 42 178" fill="none" stroke-width="4"/></g>
+              <g transform="translate(178 0) scale(.34 1) translate(-178 0)"><path d="M178 142C210 96 260 78 322 92C308 116 308 140 314 166C290 150 270 158 260 182C240 164 218 172 208 200Q188 204 176 200Z" fill="#ff8ac4"/><path d="M182 146Q240 118 318 96M184 150Q230 150 258 178" fill="none" stroke-width="4"/></g>
+              <ellipse cx="150" cy="172" rx="42" ry="50" fill="#a583ec"/><ellipse cx="150" cy="184" rx="25" ry="31" fill="#e0d0ff" stroke="none"/>
+              <path d="M106 82C78 48 74 10 92-4C122 6 140 34 140 56Z" fill="#a583ec"/><path d="M194 82C222 48 226 10 208-4C178 6 160 34 160 56Z" fill="#a583ec"/>
+              <path d="M108 62C96 42 92 22 97 14C113 22 122 38 124 52Z" fill="#ffb3d9" stroke="none"/><path d="M192 62C204 42 208 22 203 14C187 22 178 38 176 52Z" fill="#ffb3d9" stroke="none"/>
+              <ellipse cx="150" cy="96" rx="62" ry="54" fill="#a583ec"/>
+              <circle cx="124" cy="88" r="21" fill="#fff"/><circle cx="176" cy="88" r="21" fill="#fff"/>
+              <g stroke="none"><circle cx="126" cy="90" r="12" fill="#2a1840"/><circle cx="174" cy="90" r="12" fill="#2a1840"/><circle cx="130" cy="95" r="4" fill="#fff"/><circle cx="178" cy="95" r="4" fill="#fff"/></g>
+              <ellipse cx="150" cy="109" rx="9" ry="6" fill="#ff7eb6" stroke-width="4"/>
+              <g fill="#ff7eb6" stroke="none"><ellipse cx="102" cy="117" rx="11" ry="7"/><ellipse cx="198" cy="117" rx="11" ry="7"/></g>
+              <path d="M126 122Q150 144 174 122Z" fill="#8c2450" stroke-width="5"/><path d="M137 126L142 137L147 128Z" fill="#fff" stroke="none"/><path d="M153 128L158 137L163 126Z" fill="#fff" stroke="none"/>
               </g>
-              <circle cx="150" cy="144" r="12" fill="#ffd84a"/>
-              
-              <path d="M70 52 Q58 22 40 22 M96 50 Q102 20 120 16" fill="none"/>
-              <circle cx="40" cy="22" r="6" fill="#2a1840"/><circle cx="120" cy="16" r="6" fill="#2a1840"/>
-              
-              <circle cx="84" cy="66" r="24" fill="#2a1840"/>
-              <ellipse cx="84" cy="118" rx="62" ry="56" fill="#ff3b4f"/>
-              <path d="M84 64 V172" fill="none"/>
-              <circle cx="56" cy="100" r="11" fill="#2a1840"/><circle cx="112" cy="100" r="11" fill="#2a1840"/>
-              <circle cx="50" cy="138" r="9"  fill="#2a1840"/><circle cx="118" cy="138" r="9"  fill="#2a1840"/>
-              <circle cx="84" cy="150" r="8" fill="#2a1840"/>
+              <g transform="translate(-34 52) scale(.6)">
+              <path d="M112 226V246M188 226V246" fill="none" stroke-width="13"/>
+              <circle cx="150" cy="138" r="84" fill="#5b3a72"/>
+              <g><path d="M150 46C88 46 54 92 56 142C58 192 96 222 150 224Z" fill="#ff4f5e"/><g fill="#2a1840" stroke="none"><circle cx="112" cy="92" r="16"/><circle cx="82" cy="142" r="14"/></g><path d="M78 104Q88 78 108 66" fill="none" stroke="#fff" stroke-width="7" opacity=".55"/></g>
+              <g><path d="M150 46C212 46 246 92 244 142C242 192 204 222 150 224Z" fill="#ff4f5e"/><g fill="#2a1840" stroke="none"><circle cx="188" cy="92" r="16"/><circle cx="218" cy="142" r="14"/></g></g>
+              <path d="M106 152Q82 120 60 128M194 152Q218 120 240 128" fill="none"/><circle cx="58" cy="129" r="8" fill="#ffd84a"/><circle cx="242" cy="129" r="8" fill="#ffd84a"/>
+              <ellipse cx="150" cy="184" rx="66" ry="52" fill="#4a2f68"/>
+              <circle cx="124" cy="172" r="21" fill="#fff"/><circle cx="176" cy="172" r="21" fill="#fff"/>
+              <g stroke="none"><circle cx="126" cy="174" r="11" fill="#2a1840"/><circle cx="174" cy="174" r="11" fill="#2a1840"/><circle cx="122" cy="169" r="4" fill="#fff"/><circle cx="170" cy="169" r="4" fill="#fff"/></g>
+              <g fill="#ff7eb6" stroke="none"><ellipse cx="102" cy="201" rx="11" ry="7"/><ellipse cx="198" cy="201" rx="11" ry="7"/></g>
+              <path d="M132 204Q150 224 168 204Z" fill="#ff7e9d" stroke-width="5"/>
+              </g>
             </g>
-            
-            <circle cx="76" cy="62" r="5" fill="#fff"/><circle cx="94" cy="62" r="5" fill="#fff"/>
-            <path d="M76 74 Q85 82 94 74" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
           </svg>
         </div>
-        <div class="name"><span class="emo">🐞</span>Ladybug</div>
-        <div class="what">Fly to the flowers!</div>
+        <div class="name"><span class="emo">🐞</span>Animals</div>
+        <div class="what">Be a ladybug or a bat!</div>
       </a>
     </div>
 
